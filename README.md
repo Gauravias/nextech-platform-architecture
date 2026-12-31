@@ -1,0 +1,1 @@
+# nextech-platform-architecture
